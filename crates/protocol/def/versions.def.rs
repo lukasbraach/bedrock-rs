@@ -931,5 +931,13 @@ versions![
         enums: [
             % ConnectionFailReason: ConnectionFailReason,
         ] in crate::version::v2225::enums,
+    },
+    (2259, "r/26_u7", "1.26.70"): {
+        packets: [
+            % NetworkSettingsPacket: NetworkSettingsPacket^,
+            % ResourcePackStackPacket: ResourcePackStackPacket^,
+            % StartGamePacket: StartGamePacket^,
+            % TransferPlayerPacket: TransferPlayerPacket^,
+        ] in crate::version::v2259::packets,
     }
 ];
