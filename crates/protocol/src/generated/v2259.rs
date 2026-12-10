@@ -9495,7 +9495,7 @@ mod inner {
         type CommandPermissionLevel = crate::version::v662::enums::CommandPermissionLevel;
         type ComplexInventoryTransactionType =
             crate::version::v662::enums::ComplexInventoryTransactionType;
-        type ConnectionFailReason = crate::version::v2225::enums::ConnectionFailReason;
+        type ConnectionFailReason = crate::version::v2259::enums::ConnectionFailReason;
         type ContainerEnumName = crate::version::v944::enums::ContainerEnumName;
         type ContainerID = crate::version::v662::enums::ContainerID;
         type ContainerType = crate::version::v662::enums::ContainerType;

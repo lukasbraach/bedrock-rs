@@ -939,5 +939,8 @@ versions![
             % StartGamePacket: StartGamePacket^,
             % TransferPlayerPacket: TransferPlayerPacket^,
         ] in crate::version::v2259::packets,
+        enums: [
+            % ConnectionFailReason: ConnectionFailReason,
+        ] in crate::version::v2259::enums,
     }
 ];
