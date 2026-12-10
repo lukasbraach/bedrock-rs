@@ -69,7 +69,7 @@ nbtx = { git = "https://github.com/bedrock-crustaceans/nbtx" }
 uuid = { version = "1.29", features = ["v4", "serde"] }
 p384 = "0.14"
 sha2 = "0.11"
-rsa = { version = "0.10.0-rc.19", default-features = false, features = ["std", "sha2"] }
+rsa = { version = "0.10", default-features = false, features = ["std", "pkcs1v15"] }
 rand = "0.10"
 strum = "0.28"
 strum_macros = "0.28"

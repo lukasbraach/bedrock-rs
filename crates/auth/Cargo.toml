@@ -24,7 +24,6 @@ uuid.workspace = true
 ureq = { version = "3.5", optional = true }
 reqwest = { workspace = true, optional = true }
 
-# TODO: update this once 0.10 is released
 rsa.workspace = true
 
 [dev-dependencies]
